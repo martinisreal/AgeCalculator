@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgeCalculator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: lightgrey;
+        }
+
+        div {
+            max-width: 400px;
+            margin: auto;
+            text-align: center;
+            background-color: #f9f9f9cc;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .ageCalculator {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            background: none;
+        }
+
+        input[type="date"] {
+            background: lightgray;
+            opacity: 0.6;
+            border-radius: 12px;
+            padding: 14px 18px;
+            font-size: 16px;
+            cursor: pointer;
+            outline: none;
+            width: 260px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Age Calculator</h1>
+        <p>Enter your birth date to calculate your age.</p>
+        <div class="ageCalculator">
+            <input type="date" id="birthDate">
+            <button>Calculate</button>
+            <p id="ageResult"></p>
+        </div>
+    </div>
+
+
+    <script src="AgeCalculator.js"></script>
+</body>
+
+</html>
